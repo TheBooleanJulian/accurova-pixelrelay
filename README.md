@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="PixelRelay: PixelRelay by Accurova: hand out group photo edits by Room PIN, merge contributors' retouches onto the full-resolution original, review and export" width="100%"></p>
+
 # PixelRelay by Accurova
 
 **Every edit moves the picture forward.** Collaborate. Create. Preserve.
@@ -133,3 +135,12 @@ tests/                pytest suites, synthetic fixtures, e2e/ browser journey
 docs/                 architecture, security, image processing, decisions, status, screenshots
 cloudflare/worker.js  the Worker + Container class (wrangler.jsonc, package.json)
 ```
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
+
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
