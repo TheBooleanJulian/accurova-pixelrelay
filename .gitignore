@@ -12,3 +12,5 @@ tests/e2e/out/
 node_modules/
 .wrangler/
 .dev.vars
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
