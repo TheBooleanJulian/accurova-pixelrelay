@@ -4,6 +4,12 @@
 
 **Every edit moves the picture forward.** Collaborate. Create. Preserve.
 
+<!-- tbj:badges:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
+[![License](https://img.shields.io/badge/license-AGPLv3%20%2F%20Commercial-00E5FF)](LICENSE)
+[![thebooleanjulian.dev](https://img.shields.io/badge/by-thebooleanjulian.dev-05060D)](https://thebooleanjulian.dev)
+[![Accurova](https://img.shields.io/badge/part%20of-Accurova-00E5FF)](https://accurova.com)
+<!-- tbj:badges:end -->
+
 PixelRelay coordinates group photo editing. A photographer or organiser shares out the photos from a group shoot. Each contributor (often a cosplayer) downloads their originals, edits them in any app, and uploads the export. **Smart Merge** works out what they changed and puts those changes back onto the full-resolution original. Every original, upload, mask and composite is kept. The owner reviews, approves, picks final versions and exports them.
 
 Contributors don't need an account. They open the project link, enter the six-digit **Room PIN** and pick their name.
@@ -144,3 +150,11 @@ This project is dual licensed.
 - **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 <!-- tbj:license:end -->
+
+<!-- tbj:footer:start · managed by thebooleanjulian-brand — edits inside are overwritten -->
+---
+
+<div align="center">
+<sub>An <a href="https://accurova.com">Accurova</a> tool · Built by <a href="https://github.com/TheBooleanJulian">@TheBooleanJulian</a> · <a href="https://thebooleanjulian.dev">thebooleanjulian.dev</a></sub>
+</div>
+<!-- tbj:footer:end -->
